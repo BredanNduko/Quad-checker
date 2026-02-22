@@ -22,6 +22,20 @@ All files must be in the same directory when running the program.
 Example:
 
 $ ls -l
+<pre>
+$ ls -l
+-rw-r--r-- 1 student student  nov 23 14:30 main.go
+-rwxr-xr-x 1 student student  nov 23 19:18 quadchecker
+-rwxr-xr-x 1 student student  nov 23 19:50 quadA
+-rwxr-xr-x 1 student student  nov 23 19:50 quadB
+-rwxr-xr-x 1 student student  nov 23 19:50 quadC
+-rwxr-xr-x 1 student student  nov 23 19:50 quadD
+-rwxr-xr-x 1 student student  nov 23 19:50 quadE
+</pre>
+$ ./quadA 3 3 | go run .
+[quadA] [3] [3]
+$
+<pre>
 main.go
 go.mod
 quadA.go
@@ -29,16 +43,16 @@ quadB.go
 quadC.go
 quadD.go
 quadE.go
-
+</pre>
 After building, you should see:
-
+<pre>
 quadA
 quadB
 quadC
 quadD
 quadE
 quadchecker 
-
+</pre>
 ---
 
 ## Step 1: Build the Quad Executables
@@ -89,10 +103,18 @@ Then run:
 
 ### If it's quadA
 
-$ ./quadA 3 3 | go run .
-[quadA] [3] [3]
+<pre>
+$ ./quadC 1 1
+A
+$ ./quadD 1 1
+A
+$ ./quadE 1 1
+A
+$ ./quadC 1 1 | go run .
+[quadC] [1] [1] || [quadD] [1] [1] || [quadE] [1] [1]
+$
+</pre>
 
----
 
 ### If it's quadC 1 1
 
