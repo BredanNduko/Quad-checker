@@ -37,8 +37,7 @@ quadB
 quadC
 quadD
 quadE
-
-quadchecker (optional if built)
+quadchecker 
 
 ---
 
@@ -47,19 +46,21 @@ quadchecker (optional if built)
 If you have quad source files like quadA.go, quadB.go, etc,
 build them using:
 
-go build -o quadA quadA.go
-go build -o quadB quadB.go
-go build -o quadC quadC.go
-go build -o quadD quadD.go
-go build -o quadE quadE.go
+<br>go build -o quadA quadA.go<br>
+<br>go build -o quadB quadB.go<br>
+<br>go build -o quadC quadC.go<br>
+<br>go build -o quadD quadD.go<br>
+<br>go build -o quadE quadE.go<br>
+<br>go build -o quadE quadchecker.go<br>
 
 This will create executable files:
 
-quadA
-quadB
-quadC
-quadD
-quadE
+<br>quadA<br>
+<br>quadB<br>
+<br>quadC<br>
+<br>quadD<br>
+<br>quadE<br>
+<br>quadchecker<br>
 
 Make sure they are in the same directory as main.go.
 
