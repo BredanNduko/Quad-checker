@@ -114,12 +114,3 @@ $ echo -n "o--o"$'\n'"|"$'\n'"o" | go run .
 Not a quad function
 
 ---
-
-## Important Notes
-
-- All quad executables must be in the same directory.
-- Multiple matches are printed alphabetically.
-- Output must match exactly and end with a newline.
-- If no quad matches, the program prints:
-
-Not a quad function
