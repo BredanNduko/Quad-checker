@@ -5,7 +5,6 @@ import (
 	"io/ioutil"
 	"os"
 	"os/exec"
-
 	"sort"
 	"strconv"
 	"strings"
@@ -25,13 +24,15 @@ func main() {
 	// if invalid size
 	if width == 0 || height == 0 {
 		fmt.Println("Not a quad function")
+		return
 	}
+
 	//creating quad variable to hold all the quad files
-	quads := []string{"quadA", "quadB", "quadC", "quadD", "quadE"}
+	quad := []string{"quadA", "quadB", "quadC", "quadD", "quadE"}
 	var matches []string
 
 	// Test every quads
-	for _, name := range quads {
+	for _, name := range quad {
 		//run quad width and height
 		cmd := exec.Command("./"+name, strconv.Itoa(width), strconv.Itoa(height))
 		output, err := cmd.Output()
@@ -55,7 +56,7 @@ func main() {
 	fmt.Println(strings.Join(matches, " || "))
 }
 func getSize(s string) (int, int) {
-	
+
 	lines := strings.Split(strings.TrimRight(s, "\n"), "\n")
 	height := len(lines)
 
