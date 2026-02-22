@@ -52,6 +52,7 @@ build them using:
 <br>go build -o quadD quadD.go<br>
 <br>go build -o quadE quadE.go<br>
 <br>go build -o quadE quadchecker.go<br>
+<br> <br>
 
 This will create executable files:
 
@@ -61,6 +62,7 @@ This will create executable files:
 <br>quadD<br>
 <br>quadE<br>
 <br>quadchecker<br>
+<br> <br>
 
 Make sure they are in the same directory as main.go.
 
